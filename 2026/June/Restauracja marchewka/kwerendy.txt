@@ -1,0 +1,28 @@
+KWERENDA 1 
+SELECT imie, nazwisko FROM kelnerzy ORDER BY nazwisko DESC;
+
+imie	nazwisko   	
+Piotr	Wiśniewski	
+Anna	Nowak	
+Jan	Kowalski
+
+KWERENDA 2 
+SELECT COUNT(*) FROM Stoliki
+JOIN zamowienia ON zamowienia.idStolika=stoliki.id
+WHERE Stoliki.numerStolika=3 AND stoliki.sala=1;
+
+2	
+KWERENDA 3
+SELECT potrawy.nazwa FROM Potrawy
+JOIN zamowieniapotrawy ON zamowieniapotrawy.idPotrawy=potrawy.id
+JOIN zamowienia ON zamowieniapotrawy.idZamowienia=zamowienia.id
+WHERE DATE(dataZlozenia) = '2024-06-09';
+
+Spaghetti bolognese
+
+KWERENDA 4
+
+CREATE USER 'administrator'@'localhost' IDENTIFIED BY 'boss123!';
+
+KWERENDA 5 
+ALTER TABLE Potrawy MODIFY cena DECIMAL(6,2);

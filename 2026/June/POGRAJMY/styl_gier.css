@@ -1,0 +1,47 @@
+* {
+    font-family: 'Segoe UI', Tahoma;
+}
+.lewy {
+    width: 40%;
+    float: left;
+}
+.prawy {
+    width: 60%;
+    text-align: right;
+    float: right;
+}
+ul {
+    list-style-type: none;;
+}
+li {
+    display: inline;
+}
+a {
+    text-decoration: none;
+    color: #0077a2;
+}
+li a {
+    padding: 1em;
+}
+h1 {
+    text-align: center;
+}
+img {
+    width: 20em;
+    margin: 1em;
+}
+.img  {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+img:hover {
+    outline: 3px dashed #e30613;
+}
+main {
+    clear: both;
+}
+.blok {
+    text-align: center;
+}

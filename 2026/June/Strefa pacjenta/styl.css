@@ -1,0 +1,65 @@
+* {
+    font-family: 'Trebuchet MS',sans-serif;
+}
+header, footer {
+    background-color: #b17948;
+    color: white;
+    padding: 5px;
+    text-align: center;
+}
+nav {
+    background-color: #d9a97e;
+    color: white;
+    text-align: center;
+}
+.lewag, .lewad {
+    width: 40%;
+    height: 200px;
+    float: left;
+}
+.prawag {
+    width: 60%;
+    height: 120px;
+    float: right;
+}
+.prawad {
+    width: 60%;
+    height: 400px;
+    overflow: scroll;
+    float: right;
+}
+img {
+    float: right;
+    margin: 20px;
+}
+h4 {
+    text-align: right;
+    color: red;
+    font-size: 120%;
+}
+a {
+    color: white;
+    font-size: 150%;
+    margin: 30px;
+}
+.recepty {
+    background-color: peachpuff;
+    padding: 20px;
+    margin: 40px;
+    border-radius: 20px;
+}
+.recepty:hover {
+    background-color: #d9a97e;
+}
+footer{
+    clear: both;
+}
+/* main {
+    display: flex;
+    flex-direction: row;
+
+}
+
+main .lewa, .prawa {
+    flex-direction: column;
+} */

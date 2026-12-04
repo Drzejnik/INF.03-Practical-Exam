@@ -1,0 +1,25 @@
+KW1)
+
+SELECT gatunki.nazwa, nazwaNaukowa, sredniaDlugoscZycia FROM gatunki 
+JOIN rodzaje ON rodzaje.id = gatunki.rodzaj 
+WHERE rodzaje.nazwa = 'iglaste'
+ORDER BY sredniaDlugoscZycia DESC;
+
+KW2)
+
+SELECT drzewa.id, stanZdrowia, gatunki.nazwa FROM drzewa
+JOIN gatunki ON gatunki.id = drzewa.gatunek_id 
+WHERE dataPosadzenia = '2008-06-06'
+
+KW3)
+
+SELECT rodzaj, COUNT(*) AS "ilość" FROM gatunki
+GROUP BY rodzaj;
+
+KW4)
+
+SELECT nazwa, dataPosadzenia, stanZdrowia FROM gatunki 
+JOIN drzewa ON drzewa.gatunek_id=gatunki.id
+JOIN lokalizacje ON lokalizacje.id=drzewa.lokalizacja_id
+WHERE opis = 'Gdańsk, Polska'
+AND nazwa LIKE '%a';

@@ -1,0 +1,24 @@
+KW1)
+
+SELECT imie, nazwisko FROM Diagnosta
+ORDER BY nazwisko ASC;
+
+KW2)
+
+SELECT DATE(Zlecenie.data) AS dzien, COUNT(*) AS "liczba_zlecen"
+FROM Zlecenie
+GROUP BY DATE(Zlecenie.data)
+ORDER BY dzien;
+
+KW3)
+
+SELECT Zlecenie.data FROM Zlecenie 
+JOIN Pacjent ON Pacjent.id=Zlecenie.idPacjenta
+WHERE nazwisko = 'Nowicki';
+
+KW4)
+
+SELECT imie, nazwisko, pesel, Zlecenie.data, Wynik.data, Wynik.plik
+FROM Pacjent 
+LEFT JOIN Zlecenie ON Zlecenie.idPacjenta = Pacjent.id 
+LEFT JOIN Wynik ON Wynik.idZlecenia = Zlecenie.id;

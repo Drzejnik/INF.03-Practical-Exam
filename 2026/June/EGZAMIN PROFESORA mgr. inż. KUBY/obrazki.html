@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Efekty obrazu</title>
+    <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+    <header>
+        <h2>Efekty na obrazach</h2>
+    </header>
+    <main>
+    <section>
+        <img src="pszczola.jpg" alt="pszczoła na fioletowym kwiatku" id="pszczola1">
+        <br>
+        <input type="radio" name="zdjeciestyl" id="blur">
+        <label for="blur">Blur</label>
+        <br>
+        <input type="radio" name="zdjeciestyl" id="sepia">
+        <label for="sepia">Sepia</label>
+        <br>
+        <input type="radio" name="zdjeciestyl" id="negatyw">
+        <label for="negatyw">Negatyw</label>
+        <br>
+        <button onclick="funkcja1()">Zastosuj</button>
+    </section>
+    <section>
+        <img src="pomarancza.jpg" alt="drzewo pomarańczy" id="pomarancza">
+        <br>
+        <button onclick="funkcja2()">Kolorowy</button>
+        <button onclick="funkcja5()">Czarno-biały</button>
+    </section>
+    <section>
+        <img src="owoce.jpg" alt="Kosz pełen owoców" id="owoce">
+        <input type="range" name="suwakkosz" id="kosz" min="0" max="100" value="100">
+        <br>
+        <button onclick="funkcja3()" id="owoceButton">Zastosuj</button>
+    </section>
+    <section>
+        <img src="zolw.jpg" alt="Żółw w wodzie" id="zdjzolw">
+        <input type="range" name="suwakzolw" id="zolw" min="0" max="250">
+        <br>
+        <button onclick="funkcja4()">Zastosuj</button>
+    </section>
+    </main>
+    <footer>
+        <p><a href="https://www.css.com/" target="_blank">Zobacz inne efekty obrazu</a></p>
+        <p>Stronę wykonał: Mateusz Janik5F1</p>
+    </footer>
+</body>
+<script src="script.js"></script>
+</html>

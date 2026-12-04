@@ -1,0 +1,31 @@
+kw1
+SELECT nazwa, ilosc
+FROM leki
+WHERE jednostka = 'szt.';
+
+nazwa	ilosc	
+Rutinoscorbin	150	
+APAP	24	
+Gardimax	10	
+Floradix	50	
+Chlorella	100	
+
+kw2
+
+SELECT pacjenci.imie,pacjenci.nazwisko,pacjenci.rokUr FROM pacjenci WHERE rokUR > 2000 AND imie LIKE '%a';
+
+Anna	Kowalska	2001	
+
+kw3
+SELECT typy.typ,COUNT(*) FROM typy 
+JOIN leki USING(idTypy) 
+GROUP BY typy.typ;
+
+
+typ	COUNT(*)	
+syrop	3	
+tabletki	7	
+tabletki musujące	3	
+
+kw4 
+CREATE USER 'Lekarz'@'localhost' IDENTIFIED BY 'Lek@rz';

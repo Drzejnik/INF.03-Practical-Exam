@@ -1,0 +1,54 @@
+@font-face {
+    font-family: 'Dancing Script';
+    src: url('DancingScript-Regular.woff2') format('woff2'),
+        url('DancingScript-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+body {
+    font-family: 'Dancing Script',serif;
+    font-size: 120%;
+    text-align: center;
+}
+#naglowek1, aside {
+    background-color: rosybrown;
+    width: 30%;
+    float: left;
+
+}
+#naglowek2 {
+    background-color: rosybrown;
+    width: 70%;
+    height: 100px;
+    float: left;
+
+}
+section {
+    width: 70%;
+    height: 550px;
+    overflow: scroll;
+    float: right;
+
+}
+label {
+    line-height: 50px;
+}
+.miniatury {
+    width: 150px;
+    /* transition: width 1s; */
+}
+.miniatury:hover {
+    background-color: bisque;
+    width: 200px;
+    transition: width 1s;
+}
+aside {
+    text-align: left;
+    height: 350px;
+    float: left;
+}
+footer {
+    clear: both;
+}

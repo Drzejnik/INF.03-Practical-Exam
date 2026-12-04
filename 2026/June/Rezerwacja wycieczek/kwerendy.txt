@@ -1,0 +1,51 @@
+kw1:
+SELECT imie, nazwisko FROM rezerwacje WHERE wyzywienie = 3;
+
+imie	nazwisko	
+Anna	Nowakowska	
+Jan	Konieczny	
+Judyta	Kowalewska	
+Jolanta	Kowal	
+
+kw2:
+SELECT COUNT(*) FROM rezerwacje WHERE Wycieczki_id = 2 AND wylot = 'Warszawa';
+
+
+2	
+
+
+
+
+
+kw3:
+SELECT wycieczki.miejsce, rezerwacje.imie, rezerwacje.nazwisko FROM wycieczki
+JOIN rezerwacje ON wycieczki.id=rezerwacje.Wycieczki_id;
+
+
+miejsce	imie	nazwisko	
+Barcelona	Anna	Nowakowska	
+Barcelona	Karolina	Kowalska	
+Barcelona	Jan	Konieczny	
+Rzym	Monika	Zawada	
+Rzym	Judyta	Kowalewska	
+Rzym	Piotr	Nowak	
+Rzym	Jan	Zabłocki	
+Rzym	Grzegorz	Nowak	
+Londyn	Anna	Kowalska	
+Londyn	Jolanta	Kowal	
+
+
+
+
+
+kw4:
+SELECT miejsce,SUM(osob) FROM wycieczki
+JOIN rezerwacje ON wycieczki.id=rezerwacje.Wycieczki_id
+GROUP BY miejsce;
+
+
+miejsce	SUM(osob)	
+Barcelona	5	
+Londyn	4	
+Rzym	10	
+

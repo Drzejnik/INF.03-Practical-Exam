@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gra</title>
+    <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+    <header>
+        <h1>Zagraj w kółko i krzyżyk</h1>
+    </header>
+    <main>
+        <section class="lewa" id="lewa">
+            <h2>Gra kółko</h2>
+        </section>
+        <section class="srodek">
+            <table>
+                <tr>
+                    <td><img src="nic.png" onclick="wykonajRuch(this)"></td>
+                    <td><img src="nic.png" onclick="wykonajRuch(this)"></td>
+                    <td><img src="nic.png" onclick="wykonajRuch(this)"></td>
+                </tr>
+                <tr>
+                    <td><img src="nic.png" onclick="wykonajRuch(this)"></td>
+                    <td><img src="nic.png" onclick="wykonajRuch(this)"></td>
+                    <td><img src="nic.png" onclick="wykonajRuch(this)"></td>
+                </tr>
+                <tr>
+                    <td><img src="nic.png" onclick="wykonajRuch(this)"></td>
+                    <td><img src="nic.png" onclick="wykonajRuch(this)"></td>
+                    <td><img src="nic.png" onclick="wykonajRuch(this)"></td>
+                </tr>
+            </table>
+        </section>
+        <section class="prawa" id="prawa">
+            <h2>Gra krzyżyk</h2>
+        </section>
+    </main>
+    <footer>
+        <a href="https://pl.battleship-game.org/" target="_blank">Zagraj w statki</a>
+        <p>Grę opracował: Mateusz Janik 5F</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

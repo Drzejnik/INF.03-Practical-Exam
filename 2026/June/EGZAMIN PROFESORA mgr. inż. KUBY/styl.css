@@ -1,0 +1,48 @@
+* {
+    font-family: Century,sans-serif;
+    text-align: center;
+}
+body {
+    box-sizing: border-box;
+}
+header, footer {
+    background-color: indigo;
+    color: white;
+    font-style: italic;
+    padding: 2px;
+}
+section {
+    width: 50%;
+    height: 470px;
+    /* float: left; */
+}
+img {
+    padding: 3px;
+    margin: 10px;
+    border: dashed 2px slateblue;
+}
+a {
+    color: white;
+}
+button {
+    background-color: slateblue;
+    color: white;
+    border: none;
+    padding:10px 20px;
+    margin-top: 10px;
+}
+button:hover {
+    background-color: indigo;
+}
+input[type="range"] {
+    width: 80%;
+}
+footer {
+    /* clear: both; */
+}
+main {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+
+}

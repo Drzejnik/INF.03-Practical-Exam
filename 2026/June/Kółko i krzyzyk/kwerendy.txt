@@ -1,0 +1,27 @@
+kw1
+SELECT nazwa, potrzebne FROM grytowarzyskie WHERE liczbaGraczy >4;
+
+nazwa	potrzebne	
+Państwa - miasta	Kartka papieru dla każdego gracza, coś do pisania	
+Kalambury	Tablica i pisak	
+kw2 
+SELECT AVG(czasRozgrywki) AS "średnia w minutach" FROM grytowarzyskie WHERE liczbaGraczy = 2;
+
+12.7500	
+kw3 
+SELECT nazwa
+FROM grytowarzyskie
+WHERE czasRozgrywki IN (SELECT MAX(czasRozgrywki) FROM grytowarzyskie);
+
+
+nazwa	
+Państwa - miasta	
+Kalambury	
+kw4
+SELECT nazwa FROM grytowarzyskie WHERE potrzebne LIKE '%karty%' AND liczbaGraczy <4;
+
+
+nazwa	
+Piotruś Pan	
+Pasjans	
+Tysiąc	
