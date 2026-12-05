@@ -16,9 +16,9 @@ The tasks and solutions are categorized chronologically by exam year, session, a
 INF.03-Practical-Exam/
 └── 2026/
     ├── January/
-    │   └── Studio tatuazu/      # Exam sheet, frontend, PHP backend & database
+    │   └── ...                 
     └── June/
-        └── ...                  # Additional exam tasks & solutions
+        └── ...                  
 ```
 
 Each task folder includes:
@@ -32,8 +32,8 @@ Each task folder includes:
 
 | Year & Session | Project / Topic | Stack | Status |
 | :--- | :--- | :--- | :---: |
-| **2026 – January** | [Studio tatuażu](./2026/January/Studio%20tatuazu) | `HTML` `CSS` `PHP` `SQL` | ✅ Completed |
-| **2026 – June** | [June Session Tasks](./2026/June) | `HTML` `CSS` `JS` `SQL` | 🔄 In Progress |
+| **2026 – January** | [January Session Tasks](./2026/January) | `HTML` `CSS` `PHP` `SQL` | 🔄 In Progress |
+| **2026 – June** | [June Session Tasks](./2026/June) | `HTML` `CSS` `JS` `SQL` | ✅ Completed |
 
 ---
 
