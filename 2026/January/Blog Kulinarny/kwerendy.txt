@@ -1,0 +1,8 @@
+Kw1
+SELECT nazwa, trudnosc, kalorie FROM potrawy WHERE idPotrawy = 7;
+Kw2
+SELECT nazwa, rodzaj FROM potrawy JOIN rodzaje USING(idRodzaje) WHERE idPotrawy = 7;
+Kw3
+SELECT nazwa, alergen FROM potrawy JOIN lista_alergenow USING(idPotrawy) JOIN alergeny USING(idAlergeny) WHERE idPotrawy = 7;
+Kw4
+SELECT przepis, plik FROM potrawy WHERE idPotrawy =7;
