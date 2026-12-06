@@ -1,0 +1,56 @@
+*{
+    font-family: 'Trebuchet MS',sans-serif;
+}
+body {
+  background-color: blanchedalmond;
+  text-align: center;  
+  display: flow-root;
+}
+aside {
+    width: 20%;
+    float: left;
+}
+aside img {
+    width: 100%;
+}
+main {
+    width: 80%;
+    float: right;
+}
+nav {
+    text-align: left;
+    margin-left: 10%;
+}
+section {
+    background-color: Salmon;
+    margin-left: 10%;
+    padding: 10px;
+    height: 250px;
+}
+#sekcja1 {
+    display: block;
+}
+#sekcja2 {
+    display: none;
+}
+#sekcja3 {
+    display: none;
+}
+button {
+    width: 26%;
+    color: white;
+    border: none;
+    font-size: 200%;
+    background-color: crimson;
+}
+button:first-of-type {
+    background-color: Salmon;
+}
+.wzory {
+    width: 70px;
+    padding: 5px;
+    border-radius: 100%;
+}
+footer {
+    float: right;
+}
