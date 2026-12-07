@@ -1,0 +1,54 @@
+body {
+    font-family: Georgia;
+    text-align: center;
+}
+header {
+    background-color: #388E3C;
+    color: white;
+    height: 100px;
+}
+#naglowek1 {
+    width: 20%;
+    float: left;
+}
+#naglowek2 {
+    width: 80%;
+    float: right;
+}
+section {
+    background-color: #DCE775;
+    width: 50%;
+    height: 600px;
+}
+footer {
+    background-color: #388E3C;
+    color: white;
+    clear: both;
+}
+table {
+    width: 80%;
+    margin: auto;
+    border: dashed 2px #388E3C;
+}
+table img {
+    height: 70px;
+}
+a {
+    color: #388E3C;
+    margin: 20px;
+    font-style: italic;
+    font-size: 200%;
+}
+
+main {
+    clear: both;
+    display: flex;
+    flex-direction: row;
+}
+p {
+    margin: 0px;
+}
+a:hover {
+    background-color: #388E3C;
+    color: #DCE775;
+}
