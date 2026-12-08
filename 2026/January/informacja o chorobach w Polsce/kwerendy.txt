@@ -1,0 +1,8 @@
+Kwerenda1:
+	SELECT choroby.nazwa FROM choroby WHERE zakazna = 'T' ORDER BY nazwa ASC;
+Kwerenda2:
+	SELECT id, choroby.nazwa FROM choroby;
+Kwerenda3:
+	SELECT objawy.nazwa FROM objawy JOIN choroby_objawy ON objawy.id = choroby_objawy.id_objawy WHERE  id_choroby = 5;
+Kwerenda4:
+	SELECT choroby.nazwa, COUNT(*) FROM choroby JOIN choroby_objawy ON choroby.id = choroby_objawy.id_choroby WHERE zakazna = 'T' GROUP BY id_choroby;
