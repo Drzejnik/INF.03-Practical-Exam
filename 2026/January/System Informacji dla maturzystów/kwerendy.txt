@@ -1,0 +1,11 @@
+kw1:
+	SELECT maturzysta.id, imie, nazwisko FROM maturzysta WHERE szkola = 'T3' ORDER BY nazwisko ASC;
+kw2:
+	SELECT DISTINCT przedmiot FROM arkusz;
+kw3:
+	SELECT MIN(rok), MAX(rok) FROM arkusz;
+kw4:
+	SELECT maturzysta.id, AVG(punkty) AS 'Wynik' FROM maturzysta JOIN wynik ON maturzysta.id = wynik.maturzysta_id GROUP BY maturzysta.id
+	ORDER BY AVG(punkty) DESC LIMIT 1;
+kw5:
+	SELECT rok, sesja, przedmiot, punkty FROM arkusz JOIN wynik USING(symbol) WHERE maturzysta_id = 31;
